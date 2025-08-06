@@ -1,0 +1,557 @@
+* {
+    padding: 0;
+    margin: 0;
+    /* box-sizing: border-box; */
+}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+
+body{
+    background-color: black;
+     font-family: 'Poppins', sans-serif;
+     margin-bottom: 150px;
+     overflow-x:hidden;
+}
+
+.main {
+    height: 90vh;
+    /* max-height: auto-fit;  */
+    width: 100vw ;
+    background-image: url(assest/logo.jpg);
+    
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-size: minmax(1200px, 100vw); */
+    position: relative;
+}
+@media screen and (max-width: 600px){
+ 
+    .main{
+        background-size: cover;
+        height: 110vh;
+        width: 100vw;
+        padding-bottom: 20px;
+    }
+    /* .box{
+        background-size: cover;
+        height: 110vh auto;
+        width: 100%;
+        padding-bottom: 20px;
+    } */
+
+}
+.box {
+    top: 0;
+    position: absolute;
+    opacity: 0.55;
+    height: 100% ;
+    width: 100%;
+    background-color: black;
+}
+
+nav {
+    height: 100px;
+    align-items: center;
+    max-width: 80vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+
+    align-content: center;
+    gap: 10px;
+}
+
+nav .image {
+    color: red;
+    width: 120px;
+    position: relative;
+    z-index: 10;
+}
+
+nav .btn {
+    margin-right: 10px;
+    padding: 6px 18px;
+    position: relative;
+    z-index: 10;
+    
+}
+nav .btn-white{
+    background-color: rgba(1, 1, 1, 0.2);
+    color: white;
+    border: 1px solid rgb(160, 155, 155);
+    padding: 6px 30px;
+}
+nav .btn-red{
+    background-color: red;
+    color: white;
+    border: none;
+    
+}
+nav .btn-red a{
+    text-decoration: none; /* Removes the underline */
+  color: inherit; /* Inherits the color from its parent element */
+  cursor: default; /* Changes the cursor to default, not pointer */
+}
+
+.hero {
+    /* background-color: aqua; */
+    padding-top: 40px;
+    max-width: 60vw;
+    top: 0;
+    height: 50% auto;
+    margin: auto;
+    color: white;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 10;
+    gap: 30px;
+}
+
+.hero .hero-a {
+    /* max-width: auto; */
+    font-size: 50px;
+    font-weight: bolder;
+    align-items: center;
+}
+
+.hero .hero-b {
+    /* max-width: auto; */
+    font-size: 30px;
+    font-weight: 300;
+    align-items: center;
+}
+
+.hero .hero-c {
+    /* max-width: auto; */
+    font-size: 18px;
+    font-weight: 300;
+    align-items: center;
+    margin-bottom: 10px;
+}
+ .bigbutton{
+    /* max-width: auto; */
+    /* background-color: red; */
+    position: relative;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+    
+   
+}
+.bigbutton .emailinput{
+    padding: 14px 88px 14px 4px ;
+    margin-right: 6px;
+    background-color: rgba(1, 1, 1, 0.2);
+    color: rgb(255, 255, 255);
+    border: 1px solid rgb(160, 155, 155);
+  
+
+}
+.bigbutton .emailinput::placeholder{
+    color: white;
+    font-size: 14px;
+}
+.bigbutton .sub-btn{
+    padding: 14px 30px;
+    background-color: red;
+    color: white;
+    border: none;
+} 
+.bigbutton .sub-btn a{
+  text-decoration: none; /* Removes the underline */
+  color: inherit; /* Inherits the color from its parent element */
+  cursor: default; /* Changes the cursor to default, not pointer */
+}
+
+.line{
+    border: 1px solid gray;
+    
+    bottom: 0;
+}
+.card-main{
+    width: 70vw;
+    height: auto;
+    margin: auto;
+    padding-top: 20px;
+    padding-bottom: 100px;
+    padding-left: 50px;
+    /* padding-left: 10px;
+    padding-right: 10px; */
+   /* border: 3px solid red; */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-auto-columns: auto;
+    grid-row-gap: 40px;
+   /* background-color: aqua; */
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+.card{
+    justify-content: center; 
+    align-items: center;
+  margin: 10px;
+    height: 370px;
+    width: 250px;
+    background-color: blue;
+    text-align: center;
+    position: relative;
+    border-radius: 7px;
+}
+ .card1{
+    background-image: url(r.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-self: center;
+  align-self: center;
+    
+}
+.card2{
+    background-image: url(hit.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-self: center;
+  align-self: center;
+}
+.card3{
+    background-image: url(Jaat.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-self: center;
+  align-self: center;
+}
+.card4{
+    background-image: url(squid2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-self: center;
+  align-self: center;
+}
+.card5{
+    background-image: url(SummerSlam.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-self: center;
+  align-self: center;
+}
+.card6{
+    background-image: url(wensday.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-self: center;
+  align-self: center;
+}
+
+
+.watch{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 0px 0px 7px 7px ;
+    /* padding: 12px 90px; */
+    background-color: red;
+    color: white;
+    font-size: 17px;
+    font-weight: bolder;
+    text-decoration: none;
+    cursor: pointer;
+    
+}
+.watch a {
+  text-decoration: none; /* Removes the underline */
+  color: inherit; /* Inherits the color from its parent element */
+  cursor: default; /* Changes the cursor to default, not pointer */
+}
+
+.card-head {
+    width: 70vw;
+    height: auto;
+    margin: auto;
+    padding-left: 20px;
+    padding-top: 100px;
+    color: white;
+    font-weight: 900;
+    font-size: 25px;
+    /* background-color: blueviolet; */
+}
+.grad-heading{
+    color: white;
+    padding: 20px;
+}
+.gradint-box{
+    /* background-color: blueviolet; */
+     width: 70vw;
+    height: auto;
+  padding-bottom: 50px;
+   margin: auto;
+   
+}
+#vilan{
+    /* background-color: aqua; */
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    grid-gap: 20px 20px;
+   
+}
+.grad-box{
+    height: 300px;
+    width: 270px ;
+    background-color: rebeccapurple;
+    margin: 30px;
+    color: white;
+    border-radius: 9px;
+}
+.grad-box1{
+  background: #449bc7;
+background: linear-gradient(90deg, rgba(68, 155, 199, 1) 0%, rgba(166, 120, 204, 1) 100%, rgba(164, 130, 171, 1) 100%);
+  justify-self: center;
+  align-self: center;
+ position: relative;
+}
+.grad-box1 h3{
+    padding: 10px;
+    color: white;
+    font-size: 23px;
+    margin-bottom: 10pxpx;
+}
+.grad-box1 p{
+  
+  padding: 10px;  
+  line-height: 2em;
+}
+.grad-box1 img{
+ position: absolute;
+ bottom: 35px;
+ right: 35px;
+}
+
+.grad-box2{
+  background: #449bc7;
+background: linear-gradient(90deg, rgba(68, 155, 199, 1) 0%, rgba(166, 120, 204, 1) 100%, rgba(164, 130, 171, 1) 100%); 
+  justify-self: center;
+  align-self: center;
+  position: relative;
+}
+.grad-box2 h3{
+    padding: 10px;
+    color: white;
+    font-size: 23px;
+    margin-bottom: 10pxpx;
+}
+.grad-box2 p{
+  
+  padding: 10px;  
+  line-height: 2em;
+}
+.grad-box2 img{
+ position: absolute;
+ bottom: 35px;
+ right: 35px;
+}
+.grad-box3{
+  background: #449bc7;
+background: linear-gradient(90deg, rgba(68, 155, 199, 1) 0%, rgba(166, 120, 204, 1) 100%, rgba(164, 130, 171, 1) 100%); 
+  justify-self: center;
+  align-self: center;
+  position: relative;
+}
+.grad-box3 h3{
+    padding: 10px;
+    color: white;
+    font-size: 23px;
+    margin-bottom: 10pxpx;
+}
+.grad-box3 p{
+  
+  padding: 10px;  
+  line-height: 2em;
+}
+.grad-box3 img{
+ position: absolute;
+ bottom: 35px;
+ right: 35px;
+}
+.last-head{
+    margin-top: 40px;
+    padding-bottom: 30px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0);
+    width: 60vw;
+    margin: auto;
+}
+.last-main{
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    padding-bottom: 100px;
+}
+.ractbox{
+    width: 60vw;
+    align-items: center;
+    
+    justify-content: center;
+    
+}
+.ractboxes{
+    background-color: rgb(41, 40, 40);
+    color: white;
+    margin: 10px;
+    display: flex;
+    justify-content: space-between;
+    padding: 14px;
+    align-items: center;
+    font-size: 20px;
+    cursor: pointer;
+}
+.ractboxes:hover{
+    background-color: rgb(154, 153, 153);
+    transition: all 1s ease-out;
+}
+.paragraph12{
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    width: 60vw;
+    margin: auto;
+   
+}
+.footer-inbut{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-wrap: wrap;
+    margin-bottom: 60px;
+    margin: 30px;
+
+}
+.footer-inbut input{
+    /* padding: 14px 90px; */
+    padding-top: 14px;
+    padding-bottom: 14px;
+    padding-left: 7px;
+    padding-right: 90px;
+    margin-right: 12px;
+    text-align: start;
+    background-color: rgba(1, 1, 1, 0.2);
+    color: rgb(255, 253, 253);
+    margin-bottom: 30px;
+    
+}
+.footer-inbut input::placeholder{
+    color: rgb(165, 160, 160);
+    text-align: start;
+}
+.footer-inbut button{
+    padding: 14px 30px;
+    margin-right: 6px;
+    background-color: red;
+    font-size: 18px;
+    font-weight: 400;
+    color: white;
+    border: none;
+}
+.footer-inbut button a{
+    text-decoration: none;
+    color: white;
+}
+.paragraph34{
+    color: white;
+
+    /* background-color: #449bc7; */
+    width: 60vw;
+    margin: auto;
+    display: flex;
+    justify-content: ;
+    align-content: start;
+    margin-bottom: 40px;
+    
+}
+.paragraph34 p{
+    align-items: center;
+    font-weight: 300;
+}
+.minbox{
+    /* background-color: aquamarine; */
+    color: white;
+    width: 70vw;
+    margin: auto;
+    
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-gap: 20px 20px;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+    line-height: 2em;
+    margin-bottom: 88px;
+}
+.minbox1{
+  
+   height: auto;
+   /* background-color: rebeccapurple; */
+}
+.minbox2 ul li{
+      list-style: none;
+    /* background-color: rebeccapurple; */
+}
+.minbox3 ul li{
+    list-style: none;
+    /* background-color: rgb(153, 51, 76); */
+}
+.minbox4 ul li{
+    list-style: none;
+    /* background-color: rgb(212, 27, 212); */
+}
+.minbox5 ul li{
+    list-style: none;
+    /* background-color: rgb(153, 80, 51); */
+}
+.copyright{
+    width: 60vw;
+    margin: auto;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;  
+    align-items: start;
+    padding: 12px;
+}
+#select-btn{
+   padding: 6px 23px; 
+   background-color: rgba(32, 31, 31, 0.76);
+   font-size: 14px;
+   color: white;
+}
+.para-last{
+    margin-top: 39px;
+    color: white;
+}
+.para-last12{
+    /* background-color: #449bc7; */
+  margin-top: 39px;
+  color: rgb(247, 241, 241);  
+  
+}
